@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  sadarbody:
+    build: .
+    container_name: sadarbody
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GOOGLE_SHEETS_ID=${GOOGLE_SHEETS_ID}
+      - GOOGLE_SERVICE_ACCOUNT_EMAIL=${GOOGLE_SERVICE_ACCOUNT_EMAIL}
+      - GOOGLE_PRIVATE_KEY=${GOOGLE_PRIVATE_KEY}
+      - TIMEZONE=Asia/Jakarta
+    volumes:
+      # Persist WhatsApp authentication
+      - ./data/.wwebjs_auth:/app/.wwebjs_auth
+      # Persist logs
+      - ./logs:/app/logs
+    networks:
+      - sadarbody-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  sadarbody-network:
+    driver: bridge

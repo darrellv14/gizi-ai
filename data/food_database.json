@@ -1,0 +1,910 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-01-20",
+  "description": "Database makanan Indonesia untuk referensi kalori dan nutrisi",
+  "categories": {
+    "nasi": {
+      "name": "Nasi & Karbohidrat",
+      "emoji": "🍚"
+    },
+    "protein": {
+      "name": "Protein",
+      "emoji": "🥩"
+    },
+    "sayur": {
+      "name": "Sayuran",
+      "emoji": "🥬"
+    },
+    "buah": {
+      "name": "Buah-buahan",
+      "emoji": "🍎"
+    },
+    "minuman": {
+      "name": "Minuman",
+      "emoji": "🥤"
+    },
+    "snack": {
+      "name": "Snack",
+      "emoji": "🍪"
+    },
+    "jajanan": {
+      "name": "Jajanan Pasar",
+      "emoji": "🥟"
+    },
+    "masakan": {
+      "name": "Masakan Jadi",
+      "emoji": "🍲"
+    }
+  },
+  "foods": [
+    {
+      "id": "nasi_putih",
+      "name": "Nasi Putih",
+      "aliases": ["nasi", "rice"],
+      "category": "nasi",
+      "portion": {
+        "standard": "1 centong (100g)",
+        "variants": {
+          "setengah": "50g",
+          "satu_piring": "200g"
+        }
+      },
+      "nutrition": {
+        "calories": 130,
+        "protein": 2.7,
+        "carbs": 28,
+        "fat": 0.3,
+        "fiber": 0.4
+      },
+      "priceRange": {
+        "warteg": 3000,
+        "restoran": 5000
+      }
+    },
+    {
+      "id": "nasi_goreng",
+      "name": "Nasi Goreng",
+      "aliases": ["nasgor", "fried rice"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 porsi (250g)"
+      },
+      "nutrition": {
+        "calories": 400,
+        "protein": 10,
+        "carbs": 55,
+        "fat": 15
+      },
+      "priceRange": {
+        "kaki_lima": 12000,
+        "restoran": 25000
+      }
+    },
+    {
+      "id": "mie_goreng",
+      "name": "Mie Goreng",
+      "aliases": ["migor", "fried noodle"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 porsi (200g)"
+      },
+      "nutrition": {
+        "calories": 380,
+        "protein": 8,
+        "carbs": 52,
+        "fat": 14
+      },
+      "priceRange": {
+        "kaki_lima": 12000,
+        "restoran": 22000
+      }
+    },
+    {
+      "id": "mie_instan",
+      "name": "Mie Instan",
+      "aliases": ["indomie", "mie instant"],
+      "category": "nasi",
+      "portion": {
+        "standard": "1 bungkus (85g)"
+      },
+      "nutrition": {
+        "calories": 380,
+        "protein": 8,
+        "carbs": 50,
+        "fat": 16,
+        "sodium": 1000
+      },
+      "priceRange": {
+        "indomaret": 3500
+      }
+    },
+    {
+      "id": "ayam_goreng",
+      "name": "Ayam Goreng",
+      "aliases": ["ayam", "fried chicken"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 potong paha (100g)",
+        "variants": {
+          "dada": "150g",
+          "sayap": "50g"
+        }
+      },
+      "nutrition": {
+        "calories": 260,
+        "protein": 25,
+        "carbs": 3,
+        "fat": 17
+      },
+      "priceRange": {
+        "warteg": 10000,
+        "restoran": 18000
+      }
+    },
+    {
+      "id": "ayam_bakar",
+      "name": "Ayam Bakar",
+      "aliases": ["grilled chicken"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 potong (100g)"
+      },
+      "nutrition": {
+        "calories": 220,
+        "protein": 26,
+        "carbs": 4,
+        "fat": 12
+      },
+      "priceRange": {
+        "warteg": 12000,
+        "restoran": 25000
+      }
+    },
+    {
+      "id": "rendang",
+      "name": "Rendang Daging",
+      "aliases": ["rendang sapi"],
+      "category": "protein",
+      "portion": {
+        "standard": "2 potong (80g)"
+      },
+      "nutrition": {
+        "calories": 320,
+        "protein": 22,
+        "carbs": 5,
+        "fat": 25
+      },
+      "priceRange": {
+        "warteg": 15000,
+        "restoran": 35000
+      }
+    },
+    {
+      "id": "telur_dadar",
+      "name": "Telur Dadar",
+      "aliases": ["telor dadar", "omelet"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 butir (60g)"
+      },
+      "nutrition": {
+        "calories": 150,
+        "protein": 10,
+        "carbs": 1,
+        "fat": 12
+      },
+      "priceRange": {
+        "warteg": 4000,
+        "indomaret": 5000
+      }
+    },
+    {
+      "id": "telur_ceplok",
+      "name": "Telur Ceplok",
+      "aliases": ["telor ceplok", "sunny side up"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 butir (60g)"
+      },
+      "nutrition": {
+        "calories": 140,
+        "protein": 10,
+        "carbs": 0.5,
+        "fat": 11
+      },
+      "priceRange": {
+        "warteg": 4000
+      }
+    },
+    {
+      "id": "telur_rebus",
+      "name": "Telur Rebus",
+      "aliases": ["telor rebus", "boiled egg"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 butir (50g)"
+      },
+      "nutrition": {
+        "calories": 70,
+        "protein": 6,
+        "carbs": 0.5,
+        "fat": 5
+      },
+      "priceRange": {
+        "warteg": 3000,
+        "indomaret": 3500
+      }
+    },
+    {
+      "id": "tempe_goreng",
+      "name": "Tempe Goreng",
+      "aliases": ["tempe"],
+      "category": "protein",
+      "portion": {
+        "standard": "2 potong (50g)"
+      },
+      "nutrition": {
+        "calories": 150,
+        "protein": 10,
+        "carbs": 8,
+        "fat": 9
+      },
+      "priceRange": {
+        "warteg": 2000
+      }
+    },
+    {
+      "id": "tempe_bacem",
+      "name": "Tempe Bacem",
+      "aliases": [],
+      "category": "protein",
+      "portion": {
+        "standard": "2 potong (50g)"
+      },
+      "nutrition": {
+        "calories": 130,
+        "protein": 9,
+        "carbs": 10,
+        "fat": 6
+      },
+      "priceRange": {
+        "warteg": 2500
+      }
+    },
+    {
+      "id": "tahu_goreng",
+      "name": "Tahu Goreng",
+      "aliases": ["tahu"],
+      "category": "protein",
+      "portion": {
+        "standard": "2 potong (60g)"
+      },
+      "nutrition": {
+        "calories": 120,
+        "protein": 8,
+        "carbs": 3,
+        "fat": 9
+      },
+      "priceRange": {
+        "warteg": 2000
+      }
+    },
+    {
+      "id": "ikan_goreng",
+      "name": "Ikan Goreng",
+      "aliases": ["ikan"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 ekor sedang (100g)"
+      },
+      "nutrition": {
+        "calories": 200,
+        "protein": 22,
+        "carbs": 2,
+        "fat": 12
+      },
+      "priceRange": {
+        "warteg": 10000,
+        "restoran": 20000
+      }
+    },
+    {
+      "id": "ikan_bakar",
+      "name": "Ikan Bakar",
+      "aliases": ["grilled fish"],
+      "category": "protein",
+      "portion": {
+        "standard": "1 ekor sedang (100g)"
+      },
+      "nutrition": {
+        "calories": 180,
+        "protein": 24,
+        "carbs": 1,
+        "fat": 9
+      },
+      "priceRange": {
+        "warteg": 12000,
+        "restoran": 30000
+      }
+    },
+    {
+      "id": "sayur_bayam",
+      "name": "Sayur Bayam",
+      "aliases": ["bayam", "spinach"],
+      "category": "sayur",
+      "portion": {
+        "standard": "1 mangkok (100g)"
+      },
+      "nutrition": {
+        "calories": 30,
+        "protein": 2,
+        "carbs": 4,
+        "fat": 0.5,
+        "fiber": 3
+      },
+      "priceRange": {
+        "warteg": 3000
+      }
+    },
+    {
+      "id": "sayur_kangkung",
+      "name": "Tumis Kangkung",
+      "aliases": ["kangkung", "water spinach"],
+      "category": "sayur",
+      "portion": {
+        "standard": "1 porsi (100g)"
+      },
+      "nutrition": {
+        "calories": 45,
+        "protein": 2,
+        "carbs": 5,
+        "fat": 2,
+        "fiber": 2
+      },
+      "priceRange": {
+        "warteg": 3000
+      }
+    },
+    {
+      "id": "sayur_sop",
+      "name": "Sayur Sop",
+      "aliases": ["sop sayur", "vegetable soup"],
+      "category": "sayur",
+      "portion": {
+        "standard": "1 mangkok (150ml)"
+      },
+      "nutrition": {
+        "calories": 50,
+        "protein": 2,
+        "carbs": 8,
+        "fat": 1,
+        "fiber": 2
+      },
+      "priceRange": {
+        "warteg": 4000
+      }
+    },
+    {
+      "id": "sayur_asem",
+      "name": "Sayur Asem",
+      "aliases": ["sayur asam"],
+      "category": "sayur",
+      "portion": {
+        "standard": "1 mangkok (200ml)"
+      },
+      "nutrition": {
+        "calories": 60,
+        "protein": 2,
+        "carbs": 12,
+        "fat": 0.5,
+        "fiber": 3
+      },
+      "priceRange": {
+        "warteg": 4000
+      }
+    },
+    {
+      "id": "capcay",
+      "name": "Capcay",
+      "aliases": ["cap cay"],
+      "category": "sayur",
+      "portion": {
+        "standard": "1 porsi (150g)"
+      },
+      "nutrition": {
+        "calories": 100,
+        "protein": 5,
+        "carbs": 10,
+        "fat": 5
+      },
+      "priceRange": {
+        "warteg": 8000,
+        "restoran": 18000
+      }
+    },
+    {
+      "id": "gado_gado",
+      "name": "Gado-gado",
+      "aliases": ["gado gado"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 porsi (200g)"
+      },
+      "nutrition": {
+        "calories": 350,
+        "protein": 12,
+        "carbs": 30,
+        "fat": 20,
+        "fiber": 5
+      },
+      "priceRange": {
+        "kaki_lima": 12000,
+        "restoran": 20000
+      }
+    },
+    {
+      "id": "pecel",
+      "name": "Pecel",
+      "aliases": ["pecel sayur"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 porsi (200g)"
+      },
+      "nutrition": {
+        "calories": 300,
+        "protein": 10,
+        "carbs": 25,
+        "fat": 18
+      },
+      "priceRange": {
+        "kaki_lima": 10000
+      }
+    },
+    {
+      "id": "soto_ayam",
+      "name": "Soto Ayam",
+      "aliases": ["soto"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 mangkok (300ml)"
+      },
+      "nutrition": {
+        "calories": 250,
+        "protein": 15,
+        "carbs": 20,
+        "fat": 12
+      },
+      "priceRange": {
+        "kaki_lima": 12000,
+        "restoran": 22000
+      }
+    },
+    {
+      "id": "bakso",
+      "name": "Bakso",
+      "aliases": ["baso"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 mangkok (5 butir + mie)"
+      },
+      "nutrition": {
+        "calories": 350,
+        "protein": 18,
+        "carbs": 35,
+        "fat": 15
+      },
+      "priceRange": {
+        "kaki_lima": 15000,
+        "restoran": 25000
+      }
+    },
+    {
+      "id": "sate_ayam",
+      "name": "Sate Ayam",
+      "aliases": ["sate"],
+      "category": "protein",
+      "portion": {
+        "standard": "10 tusuk"
+      },
+      "nutrition": {
+        "calories": 400,
+        "protein": 30,
+        "carbs": 15,
+        "fat": 25
+      },
+      "priceRange": {
+        "kaki_lima": 20000,
+        "restoran": 35000
+      }
+    },
+    {
+      "id": "nasi_padang",
+      "name": "Nasi Padang",
+      "aliases": ["padang"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 porsi (nasi + lauk)"
+      },
+      "nutrition": {
+        "calories": 600,
+        "protein": 25,
+        "carbs": 55,
+        "fat": 30
+      },
+      "priceRange": {
+        "warteg": 20000,
+        "restoran": 35000
+      }
+    },
+    {
+      "id": "nasi_uduk",
+      "name": "Nasi Uduk",
+      "aliases": [],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 bungkus"
+      },
+      "nutrition": {
+        "calories": 350,
+        "protein": 8,
+        "carbs": 45,
+        "fat": 15
+      },
+      "priceRange": {
+        "kaki_lima": 10000
+      }
+    },
+    {
+      "id": "bubur_ayam",
+      "name": "Bubur Ayam",
+      "aliases": ["bubur"],
+      "category": "masakan",
+      "portion": {
+        "standard": "1 mangkok"
+      },
+      "nutrition": {
+        "calories": 300,
+        "protein": 12,
+        "carbs": 40,
+        "fat": 10
+      },
+      "priceRange": {
+        "kaki_lima": 10000,
+        "restoran": 18000
+      }
+    },
+    {
+      "id": "pisang",
+      "name": "Pisang",
+      "aliases": ["banana"],
+      "category": "buah",
+      "portion": {
+        "standard": "1 buah sedang (120g)"
+      },
+      "nutrition": {
+        "calories": 105,
+        "protein": 1,
+        "carbs": 27,
+        "fat": 0.4,
+        "fiber": 3
+      },
+      "priceRange": {
+        "pasar": 2000
+      }
+    },
+    {
+      "id": "apel",
+      "name": "Apel",
+      "aliases": ["apple"],
+      "category": "buah",
+      "portion": {
+        "standard": "1 buah sedang (180g)"
+      },
+      "nutrition": {
+        "calories": 95,
+        "protein": 0.5,
+        "carbs": 25,
+        "fat": 0.3,
+        "fiber": 4
+      },
+      "priceRange": {
+        "pasar": 5000,
+        "supermarket": 8000
+      }
+    },
+    {
+      "id": "jeruk",
+      "name": "Jeruk",
+      "aliases": ["orange"],
+      "category": "buah",
+      "portion": {
+        "standard": "1 buah sedang (130g)"
+      },
+      "nutrition": {
+        "calories": 62,
+        "protein": 1,
+        "carbs": 15,
+        "fat": 0.2,
+        "fiber": 3
+      },
+      "priceRange": {
+        "pasar": 3000
+      }
+    },
+    {
+      "id": "pepaya",
+      "name": "Pepaya",
+      "aliases": ["papaya"],
+      "category": "buah",
+      "portion": {
+        "standard": "1 potong (150g)"
+      },
+      "nutrition": {
+        "calories": 60,
+        "protein": 0.5,
+        "carbs": 15,
+        "fat": 0.2,
+        "fiber": 2.5
+      },
+      "priceRange": {
+        "pasar": 5000
+      }
+    },
+    {
+      "id": "semangka",
+      "name": "Semangka",
+      "aliases": ["watermelon"],
+      "category": "buah",
+      "portion": {
+        "standard": "1 potong (280g)"
+      },
+      "nutrition": {
+        "calories": 85,
+        "protein": 1.7,
+        "carbs": 21,
+        "fat": 0.4,
+        "fiber": 1
+      },
+      "priceRange": {
+        "pasar": 5000
+      }
+    },
+    {
+      "id": "teh_manis",
+      "name": "Teh Manis",
+      "aliases": ["es teh", "sweet tea"],
+      "category": "minuman",
+      "portion": {
+        "standard": "1 gelas (200ml)"
+      },
+      "nutrition": {
+        "calories": 80,
+        "protein": 0,
+        "carbs": 20,
+        "fat": 0,
+        "sugar": 20
+      },
+      "priceRange": {
+        "warteg": 3000,
+        "restoran": 8000
+      }
+    },
+    {
+      "id": "kopi_susu",
+      "name": "Kopi Susu",
+      "aliases": ["kopi", "coffee"],
+      "category": "minuman",
+      "portion": {
+        "standard": "1 gelas (200ml)"
+      },
+      "nutrition": {
+        "calories": 120,
+        "protein": 3,
+        "carbs": 15,
+        "fat": 5,
+        "sugar": 12
+      },
+      "priceRange": {
+        "warung": 8000,
+        "cafe": 25000
+      }
+    },
+    {
+      "id": "jus_jeruk",
+      "name": "Jus Jeruk",
+      "aliases": ["orange juice"],
+      "category": "minuman",
+      "portion": {
+        "standard": "1 gelas (250ml)"
+      },
+      "nutrition": {
+        "calories": 110,
+        "protein": 2,
+        "carbs": 26,
+        "fat": 0.5
+      },
+      "priceRange": {
+        "kaki_lima": 8000,
+        "restoran": 15000
+      }
+    },
+    {
+      "id": "susu_full_cream",
+      "name": "Susu Full Cream",
+      "aliases": ["susu"],
+      "category": "minuman",
+      "portion": {
+        "standard": "1 gelas (200ml)"
+      },
+      "nutrition": {
+        "calories": 120,
+        "protein": 6,
+        "carbs": 9,
+        "fat": 6
+      },
+      "priceRange": {
+        "indomaret": 5000
+      }
+    },
+    {
+      "id": "gorengan",
+      "name": "Gorengan",
+      "aliases": ["goreng-gorengan"],
+      "category": "snack",
+      "portion": {
+        "standard": "3 buah"
+      },
+      "nutrition": {
+        "calories": 250,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 15
+      },
+      "priceRange": {
+        "kaki_lima": 3000
+      }
+    },
+    {
+      "id": "kerupuk",
+      "name": "Kerupuk",
+      "aliases": ["krupuk"],
+      "category": "snack",
+      "portion": {
+        "standard": "5 lembar"
+      },
+      "nutrition": {
+        "calories": 100,
+        "protein": 1,
+        "carbs": 12,
+        "fat": 5
+      },
+      "priceRange": {
+        "warteg": 2000
+      }
+    },
+    {
+      "id": "martabak_manis",
+      "name": "Martabak Manis",
+      "aliases": ["terang bulan"],
+      "category": "jajanan",
+      "portion": {
+        "standard": "1 potong"
+      },
+      "nutrition": {
+        "calories": 350,
+        "protein": 6,
+        "carbs": 45,
+        "fat": 16,
+        "sugar": 25
+      },
+      "priceRange": {
+        "kaki_lima": 5000
+      }
+    },
+    {
+      "id": "martabak_telur",
+      "name": "Martabak Telur",
+      "aliases": ["martabak asin"],
+      "category": "jajanan",
+      "portion": {
+        "standard": "1 potong"
+      },
+      "nutrition": {
+        "calories": 300,
+        "protein": 12,
+        "carbs": 25,
+        "fat": 18
+      },
+      "priceRange": {
+        "kaki_lima": 5000
+      }
+    },
+    {
+      "id": "roti_bakar",
+      "name": "Roti Bakar",
+      "aliases": ["toast"],
+      "category": "jajanan",
+      "portion": {
+        "standard": "1 porsi (2 lembar)"
+      },
+      "nutrition": {
+        "calories": 280,
+        "protein": 6,
+        "carbs": 35,
+        "fat": 12
+      },
+      "priceRange": {
+        "kaki_lima": 10000
+      }
+    },
+    {
+      "id": "pisang_goreng",
+      "name": "Pisang Goreng",
+      "aliases": ["pisgor"],
+      "category": "jajanan",
+      "portion": {
+        "standard": "2 buah"
+      },
+      "nutrition": {
+        "calories": 200,
+        "protein": 2,
+        "carbs": 30,
+        "fat": 8
+      },
+      "priceRange": {
+        "kaki_lima": 5000
+      }
+    },
+    {
+      "id": "onde_onde",
+      "name": "Onde-onde",
+      "aliases": ["onde"],
+      "category": "jajanan",
+      "portion": {
+        "standard": "2 buah"
+      },
+      "nutrition": {
+        "calories": 180,
+        "protein": 3,
+        "carbs": 30,
+        "fat": 6
+      },
+      "priceRange": {
+        "pasar": 4000
+      }
+    },
+    {
+      "id": "risol",
+      "name": "Risol",
+      "aliases": ["risoles"],
+      "category": "jajanan",
+      "portion": {
+        "standard": "1 buah"
+      },
+      "nutrition": {
+        "calories": 150,
+        "protein": 4,
+        "carbs": 15,
+        "fat": 8
+      },
+      "priceRange": {
+        "kaki_lima": 3000
+      }
+    }
+  ],
+  "portionMultipliers": {
+    "sedikit": 0.5,
+    "setengah": 0.5,
+    "seperempat": 0.25,
+    "banyak": 1.5,
+    "double": 2,
+    "jumbo": 2
+  },
+  "cookingMethodModifiers": {
+    "goreng": { "fat": 1.5, "calories": 1.3 },
+    "bakar": { "fat": 0.9, "calories": 0.95 },
+    "rebus": { "fat": 0.7, "calories": 0.85 },
+    "kukus": { "fat": 0.8, "calories": 0.9 },
+    "panggang": { "fat": 0.85, "calories": 0.92 }
+  }
+}

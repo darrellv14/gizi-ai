@@ -1,0 +1,52 @@
+# ESLint Configuration for Sadar Body
+env:
+  node: true
+  es2021: true
+  jest: true
+
+extends:
+  - eslint:recommended
+
+parserOptions:
+  ecmaVersion: latest
+  sourceType: module
+
+rules:
+  # Error prevention
+  no-unused-vars:
+    - warn
+    - argsIgnorePattern: "^_"
+  no-console: off
+  no-constant-condition:
+    - error
+    - checkLoops: false
+
+  # Code style
+  indent:
+    - error
+    - 2
+    - SwitchCase: 1
+  linebreak-style:
+    - error
+    - unix
+  quotes:
+    - error
+    - single
+    - avoidEscape: true
+  semi:
+    - error
+    - always
+
+  # Best practices
+  eqeqeq:
+    - error
+    - always
+  no-var: error
+  prefer-const: error
+  prefer-template: warn
+  no-throw-literal: error
+  require-await: warn
+  
+  # Node.js specific
+  no-path-concat: error
+  handle-callback-err: warn
